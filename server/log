@@ -1,0 +1,39 @@
+#!/usr/bin/ruby
+#
+# This file is part of CPEE-LOGGING-COMP-RECEIVER.
+#
+# CPEE-LOGGING-COMP-RECEIVER is free software: you can redistribute it and/or
+# modify it under the terms of the GNU Lesser General Public License as
+# published by the Free Software Foundation, either version 3 of the License,
+# or (at your option) any later version.
+#
+# CPEE-LOGGING-COMP-RECEIVER is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Lesser
+# General Public License for more details.
+#
+# You should have received a copy of the GNU Lesser General Public License
+# along with CPEE-LOGGING-COMP-RECEIVER (file LICENSE in the main directory).
+# If not, see <http://www.gnu.org/licenses/>.
+
+require 'rubygems'
+if File.exist? '../lib/cpee-logging-comp-receiver/logging.rb'
+  require_relative '../lib/cpee-logging-comp-receiver/logging'
+else
+  require 'cpee-logging-comp-receiver/logging'
+end
+
+options = {
+  :host => 'localhost',
+  :port => 9313,
+  :secure => false
+}
+
+Riddl::Server.new(CPEE::Logging::SERVER, options) do
+  accessible_description true
+  cross_site_xhr true
+
+  @riddl_opts[:log_dir] ||= File.join(__dir__,'logs')
+
+  use CPEE::Logging::implementation(@riddl_opts)
+end.loop!

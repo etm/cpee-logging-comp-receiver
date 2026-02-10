@@ -1,0 +1,467 @@
+---
+log:
+  namespaces:
+    stream: https://cpee.org/datastream/
+    ssn: http://www.w3.org/ns/ssn/
+    sosa: http://www.w3.org/ns/sosa/
+  xes:
+    creator: cpee.org
+    features: nested-attributes
+  extension:
+    time: http://www.xes-standard.org/time.xesext
+    concept: http://www.xes-standard.org/concept.xesext
+    id: http://www.xes-standard.org/identity.xesext
+    lifecycle: http://www.xes-standard.org/lifecycle.xesext
+    cpee: http://cpee.org/cpee.xesext
+    stream: https://cpee.org/datastream/datastream.xesext
+    ptv: https://cpee.org/ptv/ptv.xesext
+  global:
+    trace:
+      concept:name: __NOTSPECIFIED__
+      cpee:name: __NOTSPECIFIED__
+    event:
+      concept:instance: -1
+      concept:name: __NOTSPECIFIED__
+      concept:endpoint: __NOTSPECIFIED__
+      id:id: __NOTSPECIFIED__
+      cpee:uuid: __NOTSPECIFIED__
+      lifecycle:transition: unknown
+      ptv:lifecycle:transition: unknown
+      time:timestamp: ''
+  trace:
+    concept:name: preprocessing
+    cpee:instance: de52cb2b-34c4-46e7-8d69-6473cd61051c
+event:
+  concept:instance: preprocessing
+  concept:name: Subscriber
+  id:id: subscriber
+  ptv:activity_uuid: -667089582918273726
+  cpee:instance: de52cb2b-34c4-46e7-8d69-6473cd61051c
+  lifecycle:transition: unknown
+  ptv:lifecycle:transition: unknown
+  data: No save attribute was passed, previous version will only be stored in memory
+    and not written to disk
+  time:timestamp: 2026-02-10 14:28:16,077.077
+---
+event:
+  concept:instance: preprocessing
+  concept:name: warning
+  id:id: utils.general_util
+  ptv:activity_uuid: -6014471715682358376
+  cpee:instance: de52cb2b-34c4-46e7-8d69-6473cd61051c
+  lifecycle:transition: unknown
+  ptv:lifecycle:transition: unknown
+  data: Url of a subprocess is None
+  time:timestamp: 2026-02-10 14:28:16,078.078
+---
+event:
+  concept:instance: preprocessing
+  concept:name: Subscriber
+  id:id: subscriber
+  ptv:activity_uuid: -667089582918273726
+  cpee:instance: de52cb2b-34c4-46e7-8d69-6473cd61051c
+  lifecycle:transition: unknown
+  ptv:lifecycle:transition: unknown
+  data: The global assurance level is 90
+  time:timestamp: 2026-02-10 14:28:16,078.078
+---
+event:
+  concept:instance: R0
+  concept:name: Subscriber
+  id:id: subscriber
+  ptv:activity_uuid: 7285962851326414446
+  cpee:instance: de52cb2b-34c4-46e7-8d69-6473cd61051c
+  lifecycle:transition: start
+  ptv:lifecycle:transition: start
+  data: 'Verifying Requirement R0: precedence (tree, ''obtain consent'', ''provide
+    information'') and data_value_alternative_directly_follows (tree, ''not data.consented'',
+    ''terminate'') '
+  time:timestamp: 2026-02-10 14:28:16,078.078
+---
+event:
+  concept:instance: R0
+  concept:name: precedence
+  id:id: annotated_verification
+  ptv:activity_uuid: -1400984645123122195
+  cpee:instance: de52cb2b-34c4-46e7-8d69-6473cd61051c
+  lifecycle:transition: unknown
+  ptv:lifecycle:transition: unknown
+  data: Activity "provide information" was found before "obtain consent". Ensuring
+    that provide information is not on an exclusive branch which could lead to violations
+    in some traces
+  time:timestamp: 2026-02-10 14:28:16,078.078
+---
+event:
+  concept:instance: R0
+  concept:name: precedence
+  id:id: annotated_verification
+  ptv:activity_uuid: -1400984645123122195
+  cpee:instance: de52cb2b-34c4-46e7-8d69-6473cd61051c
+  lifecycle:transition: unknown
+  ptv:lifecycle:transition: unknown
+  data: Activity "provide information" was found before "obtain consent", and "provide
+    information" is not on an exclusive branch, so precedence "obtain consent" requires
+    "provide information" before is True
+  time:timestamp: 2026-02-10 14:28:16,078.078
+---
+event:
+  concept:instance: R0
+  concept:name: warning
+  id:id: utils.data_util
+  ptv:activity_uuid: -3173752385020709667
+  cpee:instance: de52cb2b-34c4-46e7-8d69-6473cd61051c
+  lifecycle:transition: unknown
+  ptv:lifecycle:transition: unknown
+  data: Branch default was found which matches to notdata.consented, lower assurance
+  time:timestamp: 2026-02-10 14:28:16,078.078
+---
+event:
+  concept:instance: R0
+  concept:name: condition_directly_follows
+  id:id: annotated_verification
+  ptv:activity_uuid: 9210575909604291379
+  cpee:instance: de52cb2b-34c4-46e7-8d69-6473cd61051c
+  lifecycle:transition: unknown
+  ptv:lifecycle:transition: unknown
+  data: Activity "terminate" directly followed the data_condition "not data.consented"
+  time:timestamp: 2026-02-10 14:28:16,078.078
+---
+event:
+  concept:instance: R0
+  concept:name: condition_directly_follows
+  id:id: annotated_verification
+  ptv:activity_uuid: 9210575909604291379
+  cpee:instance: de52cb2b-34c4-46e7-8d69-6473cd61051c
+  lifecycle:transition: unknown
+  ptv:lifecycle:transition: unknown
+  data: Comparing if the branch directly follows after the condition is impacted
+  time:timestamp: 2026-02-10 14:28:16,078.078
+---
+event:
+  concept:instance: R0
+  concept:name: Subscriber
+  id:id: subscriber
+  ptv:activity_uuid: 7285962851326414446
+  cpee:instance: de52cb2b-34c4-46e7-8d69-6473cd61051c
+  lifecycle:transition: complete
+  ptv:lifecycle:transition: complete
+  data: Requirement R0 is False with assurance level 90
+  time:timestamp: 2026-02-10 14:28:16,078.078
+---
+event:
+  concept:instance: R1
+  concept:name: Subscriber
+  id:id: subscriber
+  ptv:activity_uuid: 3974254623015140626
+  cpee:instance: de52cb2b-34c4-46e7-8d69-6473cd61051c
+  lifecycle:transition: start
+  ptv:lifecycle:transition: start
+  data: 'Verifying Requirement R1: executed_by (tree, ''conduct interview and questionnaire'',
+    ''physician'') or executed_by (tree, ''conduct interview and questionnaire'',
+    ''trained assistant'')'
+  time:timestamp: 2026-02-10 14:28:16,078.078
+---
+event:
+  concept:instance: R1
+  concept:name: executed_by
+  id:id: annotated_verification
+  ptv:activity_uuid: 7435192362849769484
+  cpee:instance: de52cb2b-34c4-46e7-8d69-6473cd61051c
+  lifecycle:transition: unknown
+  ptv:lifecycle:transition: unknown
+  data: Activity "conduct interview and questionnaire" is executed by Resource "physician"
+  time:timestamp: 2026-02-10 14:28:16,079.079
+---
+event:
+  concept:instance: R1
+  concept:name: Subscriber
+  id:id: subscriber
+  ptv:activity_uuid: 3974254623015140626
+  cpee:instance: de52cb2b-34c4-46e7-8d69-6473cd61051c
+  lifecycle:transition: complete
+  ptv:lifecycle:transition: complete
+  data: Requirement R1 is True with assurance level 100
+  time:timestamp: 2026-02-10 14:28:16,079.079
+---
+event:
+  concept:instance: R2
+  concept:name: Subscriber
+  id:id: subscriber
+  ptv:activity_uuid: 1016427235603416025
+  cpee:instance: de52cb2b-34c4-46e7-8d69-6473cd61051c
+  lifecycle:transition: start
+  ptv:lifecycle:transition: start
+  data: 'Verifying Requirement R2: parallel (tree, ''retract consent'', ''direct questions'')
+    and directly_follows (tree, ''retract consent'', ''terminate'') '
+  time:timestamp: 2026-02-10 14:28:16,079.079
+---
+event:
+  concept:instance: R2
+  concept:name: parallel
+  id:id: annotated_verification
+  ptv:activity_uuid: 9211683743447024470
+  cpee:instance: de52cb2b-34c4-46e7-8d69-6473cd61051c
+  lifecycle:transition: unknown
+  ptv:lifecycle:transition: unknown
+  data: Activities "retract consent" and "direct questions" are in parallel
+  time:timestamp: 2026-02-10 14:28:16,079.079
+---
+event:
+  concept:instance: R2
+  concept:name: directly_follows
+  id:id: annotated_verification
+  ptv:activity_uuid: -1544418842169293935
+  cpee:instance: de52cb2b-34c4-46e7-8d69-6473cd61051c
+  lifecycle:transition: unknown
+  ptv:lifecycle:transition: unknown
+  data: Found a terminate that directly follows "retract consent"
+  time:timestamp: 2026-02-10 14:28:16,079.079
+---
+event:
+  concept:instance: R2
+  concept:name: Subscriber
+  id:id: subscriber
+  ptv:activity_uuid: 1016427235603416025
+  cpee:instance: de52cb2b-34c4-46e7-8d69-6473cd61051c
+  lifecycle:transition: complete
+  ptv:lifecycle:transition: complete
+  data: Requirement R2 is True with assurance level 100
+  time:timestamp: 2026-02-10 14:28:16,079.079
+---
+event:
+  concept:instance: R3
+  concept:name: Subscriber
+  id:id: subscriber
+  ptv:activity_uuid: 3432775148339322476
+  cpee:instance: de52cb2b-34c4-46e7-8d69-6473cd61051c
+  lifecycle:transition: start
+  ptv:lifecycle:transition: start
+  data: 'Verifying Requirement R3: timed_alternative (tree, ''monitor patient'', ''assess
+    donor'', 900) and executed_by (tree, ''assess donor'', ''physician'')'
+  time:timestamp: 2026-02-10 14:28:16,079.079
+---
+event:
+  concept:instance: R3
+  concept:name: timed_alternative
+  id:id: annotated_verification
+  ptv:activity_uuid: 4795987992164111495
+  cpee:instance: de52cb2b-34c4-46e7-8d69-6473cd61051c
+  lifecycle:transition: unknown
+  ptv:lifecycle:transition: unknown
+  data: Identified a timeout in a parallal cancel with "assess donor"
+  time:timestamp: 2026-02-10 14:28:16,079.079
+---
+event:
+  concept:instance: R3
+  concept:name: timed_alternative
+  id:id: annotated_verification
+  ptv:activity_uuid: 4795987992164111495
+  cpee:instance: de52cb2b-34c4-46e7-8d69-6473cd61051c
+  lifecycle:transition: unknown
+  ptv:lifecycle:transition: unknown
+  data: Verifying existence of "monitor patient in <Element '{http://cpee.org/ns/description/1.0}parallel'
+    at 0x7fd33f6c6c00>
+  time:timestamp: 2026-02-10 14:28:16,080.080
+---
+event:
+  concept:instance: R3
+  concept:name: executed_by
+  id:id: annotated_verification
+  ptv:activity_uuid: -2800453925384245250
+  cpee:instance: de52cb2b-34c4-46e7-8d69-6473cd61051c
+  lifecycle:transition: unknown
+  ptv:lifecycle:transition: unknown
+  data: Activity "assess donor" is executed by Resource "physician"
+  time:timestamp: 2026-02-10 14:28:16,080.080
+---
+event:
+  concept:instance: R3
+  concept:name: Subscriber
+  id:id: subscriber
+  ptv:activity_uuid: 3432775148339322476
+  cpee:instance: de52cb2b-34c4-46e7-8d69-6473cd61051c
+  lifecycle:transition: complete
+  ptv:lifecycle:transition: complete
+  data: Requirement R3 is True with assurance level 100
+  time:timestamp: 2026-02-10 14:28:16,080.080
+---
+event:
+  concept:instance: R4
+  concept:name: Subscriber
+  id:id: subscriber
+  ptv:activity_uuid: 4313384997524416664
+  cpee:instance: de52cb2b-34c4-46e7-8d69-6473cd61051c
+  lifecycle:transition: start
+  ptv:lifecycle:transition: start
+  data: 'Verifying Requirement R4: data_value_alternative_eventually_follows (tree,
+    ''assessment_status == "rejected" '', ''inform of rejection'') and directly_follows
+    (tree, ''inform of rejection'', ''terminate'') '
+  time:timestamp: 2026-02-10 14:28:16,080.080
+---
+event:
+  concept:instance: R4
+  concept:name: warning
+  id:id: utils.data_util
+  ptv:activity_uuid: -206405743883985136
+  cpee:instance: de52cb2b-34c4-46e7-8d69-6473cd61051c
+  lifecycle:transition: unknown
+  ptv:lifecycle:transition: unknown
+  data: Condition mapped via in compared to ==, lower assurances
+  time:timestamp: 2026-02-10 14:28:16,080.080
+---
+event:
+  concept:instance: R4
+  concept:name: condition_eventually_follows
+  id:id: annotated_verification
+  ptv:activity_uuid: -2349095233207408725
+  cpee:instance: de52cb2b-34c4-46e7-8d69-6473cd61051c
+  lifecycle:transition: unknown
+  ptv:lifecycle:transition: unknown
+  data: Activity "inform of rejection" was found on branch following condition "assessment_status
+    == "rejected" "
+  time:timestamp: 2026-02-10 14:28:16,080.080
+---
+event:
+  concept:instance: R4
+  concept:name: condition_eventually_follows
+  id:id: annotated_verification
+  ptv:activity_uuid: -2349095233207408725
+  cpee:instance: de52cb2b-34c4-46e7-8d69-6473cd61051c
+  lifecycle:transition: unknown
+  ptv:lifecycle:transition: unknown
+  data: Found 2 calls that influence condition "assessment_status == "rejected" .
+    Checking if both are prior to branch"
+  time:timestamp: 2026-02-10 14:28:16,080.080
+---
+event:
+  concept:instance: R4
+  concept:name: leads_to
+  id:id: annotated_verification
+  ptv:activity_uuid: -4550126065751130938
+  cpee:instance: de52cb2b-34c4-46e7-8d69-6473cd61051c
+  lifecycle:transition: unknown
+  ptv:lifecycle:transition: unknown
+  data: Activity "<Element '{http://cpee.org/ns/description/1.0}call' at 0x7fd33f6af790>"
+    is before Activity "<Element '{http://cpee.org/ns/description/1.0}alternative'
+    at 0x7fd33f6ae070>, checking if <Element '{http://cpee.org/ns/description/1.0}alternative'
+    at 0x7fd33f6ae070> is on a different exclusive branch"
+  time:timestamp: 2026-02-10 14:28:16,080.080
+---
+event:
+  concept:instance: R4
+  concept:name: leads_to
+  id:id: annotated_verification
+  ptv:activity_uuid: -4550126065751130938
+  cpee:instance: de52cb2b-34c4-46e7-8d69-6473cd61051c
+  lifecycle:transition: unknown
+  ptv:lifecycle:transition: unknown
+  data: Activity "<Element '{http://cpee.org/ns/description/1.0}call' at 0x7fd33f6af1a0>"
+    is before Activity "<Element '{http://cpee.org/ns/description/1.0}alternative'
+    at 0x7fd33f6ae070>, checking if <Element '{http://cpee.org/ns/description/1.0}alternative'
+    at 0x7fd33f6ae070> is on a different exclusive branch"
+  time:timestamp: 2026-02-10 14:28:16,080.080
+---
+event:
+  concept:instance: R4
+  concept:name: condition_eventually_follows
+  id:id: annotated_verification
+  ptv:activity_uuid: -2349095233207408725
+  cpee:instance: de52cb2b-34c4-46e7-8d69-6473cd61051c
+  lifecycle:transition: unknown
+  ptv:lifecycle:transition: unknown
+  data: All calls that influence the condition are prior to the condition, so eventually
+    follows is satisfied
+  time:timestamp: 2026-02-10 14:28:16,080.080
+---
+event:
+  concept:instance: R4
+  concept:name: directly_follows
+  id:id: annotated_verification
+  ptv:activity_uuid: 4145321667082977742
+  cpee:instance: de52cb2b-34c4-46e7-8d69-6473cd61051c
+  lifecycle:transition: unknown
+  ptv:lifecycle:transition: unknown
+  data: Found a terminate that directly follows "inform of rejection"
+  time:timestamp: 2026-02-10 14:28:16,081.081
+---
+event:
+  concept:instance: R4
+  concept:name: Subscriber
+  id:id: subscriber
+  ptv:activity_uuid: 4313384997524416664
+  cpee:instance: de52cb2b-34c4-46e7-8d69-6473cd61051c
+  lifecycle:transition: complete
+  ptv:lifecycle:transition: complete
+  data: Requirement R4 is True with assurance level 90
+  time:timestamp: 2026-02-10 14:28:16,081.081
+---
+event:
+  concept:instance: R5
+  concept:name: Subscriber
+  id:id: subscriber
+  ptv:activity_uuid: -3866759162673453700
+  cpee:instance: de52cb2b-34c4-46e7-8d69-6473cd61051c
+  lifecycle:transition: start
+  ptv:lifecycle:transition: start
+  data: 'Verifying Requirement R5: activity_receives (tree, ''conduct interview and
+    questionnaire'', ''assessment_status'') and activity_receives (tree, ''direct
+    questions'', ''assessment_status'')'
+  time:timestamp: 2026-02-10 14:28:16,081.081
+---
+event:
+  concept:instance: R5
+  concept:name: activity_receives
+  id:id: annotated_verification
+  ptv:activity_uuid: 4853905760348629560
+  cpee:instance: de52cb2b-34c4-46e7-8d69-6473cd61051c
+  lifecycle:transition: unknown
+  ptv:lifecycle:transition: unknown
+  data: data object "assessment_status" is finalized from Activity "conduct interview
+    and questionnaire"
+  time:timestamp: 2026-02-10 14:28:16,081.081
+---
+event:
+  concept:instance: R5
+  concept:name: activity_receives
+  id:id: annotated_verification
+  ptv:activity_uuid: 4853905760348629560
+  cpee:instance: de52cb2b-34c4-46e7-8d69-6473cd61051c
+  lifecycle:transition: unknown
+  ptv:lifecycle:transition: unknown
+  data: data object "assessment_status" is finalized from Activity "direct questions"
+  time:timestamp: 2026-02-10 14:28:16,081.081
+---
+event:
+  concept:instance: R5
+  concept:name: Subscriber
+  id:id: subscriber
+  ptv:activity_uuid: -3866759162673453700
+  cpee:instance: de52cb2b-34c4-46e7-8d69-6473cd61051c
+  lifecycle:transition: complete
+  ptv:lifecycle:transition: complete
+  data: Requirement R5 is True with assurance level 100
+  time:timestamp: 2026-02-10 14:28:16,081.081
+---
+event:
+  concept:instance: R5
+  concept:name: Subscriber
+  id:id: subscriber
+  ptv:activity_uuid: -3866759162673453700
+  cpee:instance: de52cb2b-34c4-46e7-8d69-6473cd61051c
+  lifecycle:transition: unknown
+  ptv:lifecycle:transition: unknown
+  data: 'Currently required activities for the process are: {''provide information'',
+    ''inform of rejection'', ''retract consent'', ''assess donor'', ''direct questions'',
+    ''obtain consent'', ''conduct interview and questionnaire'', ''monitor patient''}'
+  time:timestamp: 2026-02-10 14:28:16,081.081
+---
+event:
+  concept:instance: R5
+  concept:name: Subscriber
+  id:id: subscriber
+  ptv:activity_uuid: -3866759162673453700
+  cpee:instance: de52cb2b-34c4-46e7-8d69-6473cd61051c
+  lifecycle:transition: unknown
+  ptv:lifecycle:transition: unknown
+  data: 'Currently missing activities for the process are: set()'
+  time:timestamp: 2026-02-10 14:28:16,081.081
